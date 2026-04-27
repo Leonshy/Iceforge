@@ -1,0 +1,15 @@
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Variables de entorno
+.env
+
+# Configuración de editores
+.vscode/
+.idea/
+
+# Archivos del sistema operativo
+.DS_Store        # Mac
+Thumbs.db        # Windows
